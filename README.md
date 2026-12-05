@@ -1,3 +1,6 @@
+<!-- cold-fold-pointer -->
+> **Part of the Cold Fold framework.** The current home of the Cold Fold framework and its engine is **[Phoenix-2.0-Apex-Edition](https://github.com/Hydrogenesi/Phoenix-2.0-Apex-Edition)**. This repository is kept as related work by James Paul Stanley Jr. ([ORCID 0000-0003-1898-6907](https://orcid.org/0000-0003-1898-6907)).
+
 # TUA · MATRIUN
 
 MATRIUN is a small, pure-Python matrix utility library with a command-line demo.
@@ -87,3 +90,7 @@ or `docs/71_ORDER*` is implemented in this repository; the only code is
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+Copyright © 2026 James Paul Stanley Jr. Licensing terms are in [LICENSE](LICENSE).
