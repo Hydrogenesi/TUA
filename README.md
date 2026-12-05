@@ -3,6 +3,12 @@
 MATRIUN is a small, pure-Python matrix utility library with a command-line demo.
 No external runtime dependencies. Python 3.9+.
 
+## Feature Preview
+
+Plate71 matrix visualization is currently specified as a design-level preview for future implementation:
+
+- [Plate71 Renderer Specification](docs/plate71_renderer_spec.md)
+
 ## Install
 
 ```bash
