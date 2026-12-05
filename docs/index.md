@@ -1,8 +1,8 @@
-# Documentation Hub
+# MATRIUN Documentation Hub
 
-## MATRIUN
+MATRIUN is a pure-Python matrix utility library with a CLI demo. Python 3.9+, no runtime dependencies.
 
-MATRIUN provides small, focused matrix helpers for Python and includes a CLI demo.
+## Guides
 
 ## Navigation
 
@@ -12,36 +12,28 @@ MATRIUN provides small, focused matrix helpers for Python and includes a CLI dem
 
 ## Installation
 
+## Install
+
 ```bash
-pip install .
+pip install .            # library + CLI
+pip install -e ".[dev]"  # editable, with pytest
 ```
 
 ## CLI
 
-Run the demo:
-
 ```bash
-matriun demo
-```
-
-Run a larger demo:
-
-```bash
-matriun demo --size 4
-```
-
-Show help:
-
-```bash
+matriun                 # 3x3 demo
+matriun demo --size 4   # 4x4 demo
 matriun --help
 ```
 
-## Library Example
+## Library example
 
 ```python
-from matriun import create_identity_matrix, multiply_matrices
+from matriun import add_matrices, create_identity_matrix, multiply_matrices
 
 identity = create_identity_matrix(2)
 data = [[2, 1], [0, 3]]
-print(multiply_matrices(identity, data))
+print(multiply_matrices(identity, data))   # [[2, 1], [0, 3]]
+print(add_matrices(data, identity))        # [[3, 1], [0, 4]]
 ```
