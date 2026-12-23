@@ -1,0 +1,28 @@
+[project]
+name = "my_first_flow"
+version = "0.1.0"
+description = "Researches a topic on the web and saves a cited brief to Notion"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[anthropic,tools]>=1.15.54,<2.0.0",
+    "json-repair>=0.60.1",
+    "tavily-python>=0.8.5",
+]
+
+[project.scripts]
+kickoff = "my_first_flow.main:kickoff"
+run_crew = "my_first_flow.main:kickoff"
+plot = "my_first_flow.main:plot"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "flow"
+project_id = "d3f7f33a-2d2a-4614-af2b-152268871346"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
