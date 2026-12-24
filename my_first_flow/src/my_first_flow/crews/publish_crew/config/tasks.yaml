@@ -1,0 +1,13 @@
+publish_task:
+  description: >
+    1. Create one page titled "{title}" under the parent page {parent_page_id}.
+    For the page's Markdown content, pass exactly this token and nothing else:
+    {content_token}
+    It is replaced with the full brief when the action runs.
+
+    2. Read the new page back as Markdown, using the ID that Notion returned.
+
+    Create the page only once, even if a step fails.
+  expected_output: >
+    The new page's ID and URL, exactly as the create action returned them.
+  agent: publisher
