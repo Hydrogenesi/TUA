@@ -128,6 +128,9 @@ Per-cycle validation sequence (single operator):
 When a boundary mismatch is detected:
 
 ```python
+from dataclasses import dataclass
+
+@dataclass
 class ErrorFlag:
     operator_id: str       # "A", "B", "C", or "D"
     error_type: str        # "BoundaryMismatch" | "SegmentCorruption" | "RuleViolation"
