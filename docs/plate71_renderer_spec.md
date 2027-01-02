@@ -371,7 +371,7 @@ Ring cycle (all four operators, one depth layer):
     ├─ Collect outputs: {A: result_A, B: result_B, C: result_C, D: result_D}
     ├─ Aggregate statuses → rollup_cycle([seg_status_A, ..., seg_status_D])
     ├─ if "Committed"   → write state, advance ring
-    ├─ if "PendingRepair" → retry once
+    ├─ if "PendingRepair" → retry up to retry_limit times
     └─ if "Rollback"    → restore previous state, log full error chain
 ```
 
